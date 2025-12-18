@@ -1,0 +1,1 @@
+Use OnPush change detection to improve performance. Lazy-load modules when possible.
